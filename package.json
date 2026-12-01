@@ -126,7 +126,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.5.2",
-    "@changesets/changelog-github": "1.0.1",
+    "@changesets/changelog-github": "2.0.0",
     "@changesets/cli": "3.0.3",
     "@tsconfig/node-lts": "^24.0.0",
     "@tsconfig/node-ts": "^23.6.4",
