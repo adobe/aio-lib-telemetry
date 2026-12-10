@@ -37,8 +37,8 @@ jobs:
       # We want to run checks on all versions, even if some fail.
       fail-fast: false
       matrix:
-        # Current LTS, Latest stable
-        node-version: [22, 24]
+        # Maintenance LTS, Maintenance LTS, Active LTS
+        node-version: [22, 24, 26]
 
     steps:
       - name: Checkout code

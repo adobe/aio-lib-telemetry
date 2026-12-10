@@ -48,8 +48,8 @@ jobs:
         id: announcement
         if: steps.changesets.outputs.published == 'true'
         run: |
-          # From Node v22.18.0, the node command is able to run .ts files directly (if it only needs type stripping).
-          # As of August 2025, Node v22.18.0 is already LTS (the version used by this workflow).
+          # Native TypeScript type stripping is available on every supported Node version (>=22.18),
+          # so the node command can run .ts files directly on lts/* (the version used by this workflow).
           SLACK_WEBHOOK_PAYLOAD="$(node .github/scripts/announce.ts '${{ steps.changesets.outputs.published-packages }}')"
           echo "SLACK_WEBHOOK_PAYLOAD=$SLACK_WEBHOOK_PAYLOAD" >> "$GITHUB_OUTPUT"
 
