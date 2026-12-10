@@ -16,7 +16,6 @@
   "expandParameters": true,
   "useCodeBlocks": true,
   "mergeReadme": true,
-  "formatWithPrettier": true,
 
   "indexFormat": "table",
   "parametersFormat": "table",

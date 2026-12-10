@@ -1,17 +1,17 @@
-name: 'Setup Environment'
-description: 'Prepares the CI environment for other workflows'
+name: "Setup Environment"
+description: "Prepares the CI environment for other workflows"
 inputs:
   node-version:
-    description: 'Node.js version to setup'
+    description: "Node.js version to setup"
     required: true
-  
+
   install-deps:
-    description: 'Whether to install dependencies'
+    description: "Whether to install dependencies"
     required: false
     default: true
 
 runs:
-  using: 'composite'
+  using: "composite"
   steps:
     - name: Setup pnpm
       uses: pnpm/action-setup@ea17c68df8912ef543352723c149a84f56e3d413 # v6.1.0
@@ -26,4 +26,3 @@ runs:
       if: ${{ inputs.install-deps }}
       run: pnpm install --frozen-lockfile
       shell: bash
-      

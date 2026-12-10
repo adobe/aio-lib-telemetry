@@ -16,7 +16,9 @@ const telemetryConfig = defineTelemetryConfig((params, isDev) => {
   const meter = metrics.getMeter("my-custom-meter");
 
   return {
-    sdkConfig: {/* SDK Configuration */},
+    sdkConfig: {
+      /* SDK Configuration */
+    },
 
     tracer,
     meter,

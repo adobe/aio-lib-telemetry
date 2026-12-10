@@ -9,7 +9,8 @@
       "!coverage",
       "!node_modules",
       "!**/skills",
-      "!**/evals"
+      "!**/evals",
+      "!**/{CODE_OF_CONDUCT,CONTRIBUTING,SECURITY}.md"
     ]
   },
 
@@ -24,15 +25,9 @@
     }
   },
 
-  // Markdown is formatted by Prettier, and YAML is not auto-formatted.
-  "markdown": {
-    "formatter": {
-      "enabled": false
-    }
-  },
   "yaml": {
     "formatter": {
-      "enabled": false
+      "bracketSpacing": false
     }
   },
 
