@@ -24,6 +24,18 @@
     }
   },
 
+  // Markdown is formatted by Prettier, and YAML is not auto-formatted.
+  "markdown": {
+    "formatter": {
+      "enabled": false
+    }
+  },
+  "yaml": {
+    "formatter": {
+      "enabled": false
+    }
+  },
+
   "linter": {
     "enabled": true,
     "rules": {
@@ -59,6 +71,17 @@
         "rules": {
           "style": {
             "noMagicNumbers": "off"
+          }
+        }
+      }
+    },
+    {
+      // False positive: `declare global` blocks need `var` to declare globals.
+      "includes": ["global.d.ts"],
+      "linter": {
+        "rules": {
+          "style": {
+            "useVarsOnTop": "off"
           }
         }
       }

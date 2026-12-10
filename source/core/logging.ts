@@ -14,6 +14,7 @@ import AioLogger from "@adobe/aio-lib-core-logging";
 import { DiagLogLevel, diag } from "@opentelemetry/api";
 import { OpenTelemetryTransportV3 } from "@opentelemetry/winston-transport";
 
+// biome-ignore lint/suspicious/noImportCycles: Only used inside functions, so load order is safe.
 import { ensureSdkInitialized } from "#core/sdk";
 import {
   getRuntimeActionMetadata,
