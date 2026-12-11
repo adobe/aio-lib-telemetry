@@ -69,6 +69,7 @@
     "assist:apply": "biome check --write --formatter-enabled=false --linter-enabled=false --assist-enabled=true --no-errors-on-unmatched",
     "build": "tsdown",
     "changeset": "changeset",
+    "changeset:version": "changeset version && pnpm format CHANGELOG.md",
     "check:ci": "biome ci --formatter-enabled=true --linter-enabled=true --assist-enabled=true --no-errors-on-unmatched",
     "docs": "typedoc && biome format --write docs/api-reference",
     "format": "biome format --write --no-errors-on-unmatched",
