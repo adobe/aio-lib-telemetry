@@ -2,7 +2,7 @@
   "editor.tabSize": 2,
   "json.schemaDownload.enable": true,
 
-  "[javascript][typescript][javascriptreact][typescriptreact][json][jsonc][css][graphql]": {
+  "[javascript][typescript][javascriptreact][typescriptreact][json][jsonc][css][graphql][markdown][yaml]": {
     "editor.formatOnPaste": true,
     "editor.formatOnSave": true,
     "editor.defaultFormatter": "biomejs.biome"
@@ -13,9 +13,7 @@
     "editor.unicodeHighlight.ambiguousCharacters": false,
     "editor.unicodeHighlight.invisibleCharacters": false,
     "diffEditor.ignoreTrimWhitespace": false,
-    "editor.wordWrap": "on",
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
-    "editor.formatOnSave": true
+    "editor.wordWrap": "on"
   },
 
   "emmet.showExpandedAbbreviation": "never",

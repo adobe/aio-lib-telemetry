@@ -11,28 +11,23 @@ import {
   // Configuration
   defineTelemetryConfig,
   defineMetrics,
-
   // Configuration Helpers
   getAioRuntimeAttributes,
   getAioRuntimeResource,
   getAioRuntimeResourceWithAttributes,
   getPresetInstrumentations,
-
   // Tracing Helpers
   getActiveSpan,
   tryGetActiveSpan,
   addEventToActiveSpan,
   serializeContextIntoCarrier,
   deserializeContextFromCarrier,
-
   // Instrumentation
   instrument,
   instrumentEntrypoint,
   getInstrumentationHelpers,
-
   // Logging
   getLogger,
-
   // Global Telemetry API
   getGlobalTelemetryApi,
 } from "@adobe/aio-lib-telemetry";

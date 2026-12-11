@@ -2,11 +2,11 @@
 
 This overview serves as a curated collection of the most important concepts and patterns from the extensive official OpenTelemetry documentation. For any topics not included here, you will find links throughout the guide that direct you to the relevant sections of the official documentation. Use these links to explore further or clarify details as you work with OpenTelemetry in practice.
 
-<br />
+<br>
 <div align="center">
   <img alt="OpenTelemetry Logo" src="../images/open-telemetry.png">
 </div>
-<br />
+<br>
 
 - [🔭 Introduction to OpenTelemetry](#-introduction-to-opentelemetry)
   - [What is OpenTelemetry?](#what-is-opentelemetry)
@@ -55,7 +55,7 @@ OTLP supports multiple transmission protocols and encodings to accommodate diffe
 
 The simplest pattern is to export your telemetry signals directly to an observability backend. This is usually done via a language-specific OpenTelemetry SDK. It's the easiest to setup and requires no intermediate infrastructure, which makes it suitable for development/test environments or simple applications. This method might not be the best for complex applications that span multiple different services and processes, but all depends on your specific needs.
 
-<br />
+<br>
 <div align="center">
   <img alt="OpenTelemetry Logo" src="../images/no-collector.png">
 </div>
@@ -74,9 +74,12 @@ Collectors are commonly deployed in two patterns:
 
 This approach is recommended for production environments, as it enables advanced features like multi-destination export, data enrichment, and dynamic configuration without modifying application code. ([Learn more](https://opentelemetry.io/docs/collector/))
 
-<br />
+<br>
 <div align="center">
-  <img alt="OpenTelemetry Collector Architecture" src="../images/with-collector.png">
+  <img
+    alt="OpenTelemetry Collector Architecture"
+    src="../images/with-collector.png"
+  >
 </div>
 
 #### Architecture: Receivers, Processors, Exporters
@@ -90,7 +93,7 @@ The OpenTelemetry Collector follows a pipeline model consisting of three key com
 > [!NOTE]
 > When exporting [telemetry directly from the application](#application-level-export), the pipeline model described above does not fully apply. There are no receivers involved; the SDK sends data directly to the backend using an exporter (with optional, in-code processing).
 
-<br />
+<br>
 <div align="center">
   <img alt="OpenTelemetry Logo" src="../images/otel-architecture.png">
 </div>

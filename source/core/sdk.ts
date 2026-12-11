@@ -13,6 +13,7 @@
 import { diag } from "@opentelemetry/api";
 import { NodeSDK } from "@opentelemetry/sdk-node";
 
+// biome-ignore lint/suspicious/noImportCycles: Only used inside functions, so load order is safe.
 import { setOtelDiagLogger } from "#core/logging";
 
 import type { NodeSDKConfiguration } from "@opentelemetry/sdk-node";

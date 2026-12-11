@@ -51,7 +51,6 @@ function tryExtractRemoteSpanContext(ctx: Context) {
   const span = trace.getSpan(ctx);
   const spanContext = span?.spanContext();
 
-  // biome-ignore lint/suspicious/noUnnecessaryConditions: False positive
   const valid = spanContext?.isRemote && isSpanContextValid(spanContext);
   return valid ? spanContext : null;
 }

@@ -52,7 +52,7 @@ jobs:
           # As of August 2025, Node v22.18.0 is already LTS (the version used by this workflow).
           SLACK_WEBHOOK_PAYLOAD="$(node .github/scripts/announce.ts '${{ steps.changesets.outputs.published-packages }}')"
           echo "SLACK_WEBHOOK_PAYLOAD=$SLACK_WEBHOOK_PAYLOAD" >> "$GITHUB_OUTPUT"
-      
+
       - name: Notify on Slack
         uses: slackapi/slack-github-action@dcb1066f776dd043e64d0e8ba94ca15cc7e1875d # v4.0.0
         if: steps.changesets.outputs.published == 'true'

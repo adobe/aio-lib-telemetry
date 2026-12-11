@@ -1,10 +1,10 @@
 # OpenTelemetry Instrumentation with New Relic
 
-<br />
+<br>
 <div align="center">
   <img alt="New Relic Logo" src="../../docs/images/new-relic/logo.png">
 </div>
-<br />
+<br>
 
 This guide demonstrates how to configure runtime actions to send telemetry signals directly to New Relic. Since we'll send signals without an OpenTelemetry Collector intermediary, this approach works seamlessly in both **development** (`aio app dev`) and **production** (`aio app deploy`) environments.
 
@@ -140,7 +140,21 @@ Navigate to your instrumented service's UI (`my-app-builder-app` in this example
 ![Distributed Tracing](../images/new-relic/distributed-tracing-view.png)
 
 <p>
-  Click on a trace to see its constituent spans, and also additional details, like the <a href="https://opentelemetry.io/docs/specs/otel/logs/#log-correlation">logs correlated to that trace</a> (<span style="color: lightgreen;"><b>green square</b></span>). If you click on a span, you can see the associated <a href="https://opentelemetry.io/docs/concepts/signals/traces/#span-events">span events</a> (<span style="color: red;"><b>red square</b></span>), and the <a href="https://opentelemetry.io/docs/concepts/signals/traces/#attributes">span attributes</a> (<span style="color: yellow;"><b>yellow square</b></span>).
+  Click on a trace to see its constituent spans, and also additional details,
+  like the
+  <a href="https://opentelemetry.io/docs/specs/otel/logs/#log-correlation"
+    >logs correlated to that trace</a
+  >
+  (<span style="color: lightgreen;"><b>green square</b></span>). If you click on
+  a span, you can see the associated
+  <a href="https://opentelemetry.io/docs/concepts/signals/traces/#span-events"
+    >span events</a
+  >
+  (<span style="color: red;"><b>red square</b></span>), and the
+  <a href="https://opentelemetry.io/docs/concepts/signals/traces/#attributes"
+    >span attributes</a
+  >
+  (<span style="color: yellow;"><b>yellow square</b></span>).
 </p>
 
 > [!TIP]

@@ -4,24 +4,24 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: 'Version to deprecate (e.g., 1.0.0 or @adobe/aio-lib-telemetry@1.0.0)'
+        description: "Version to deprecate (e.g., 1.0.0 or @adobe/aio-lib-telemetry@1.0.0)"
         required: true
         type: string
 
       message:
-        description: 'Deprecation message'
+        description: "Deprecation message"
         required: true
         type: string
-        default: 'This version has been deprecated. Please upgrade to the latest version.'
-      
+        default: "This version has been deprecated. Please upgrade to the latest version."
+
       unpublish:
-        description: 'Also unpublish the version (WARNING: Irreversible and discouraged by npm)'
+        description: "Also unpublish the version (WARNING: Irreversible and discouraged by npm)"
         required: false
         type: boolean
         default: false
-      
+
       dry_run:
-        description: 'Dry run (simulate without making actual changes)'
+        description: "Dry run (simulate without making actual changes)"
         required: false
         type: boolean
         default: false
@@ -40,8 +40,8 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
         with:
-          node-version: 'lts/*'
-          registry-url: 'https://registry.npmjs.org'
+          node-version: "lts/*"
+          registry-url: "https://registry.npmjs.org"
 
       - name: Validate and normalize version
         id: version
@@ -50,9 +50,9 @@ jobs:
           echo "Message: ${{ inputs.message }}"
           echo "Also unpublish: ${{ inputs.unpublish }}"
           echo "Dry run: ${{ inputs.dry_run }}"
-          
+
           VERSION="${{ inputs.version }}"
-          
+
           # Validate version format (major.minor.patch only)
           # Regex source: Simplified semantic versioning pattern matching X.Y.Z format
           # Reference: https://semver.org/ (basic version core: MAJOR.MINOR.PATCH)
@@ -70,14 +70,14 @@ jobs:
             echo "::error::Pre-release versions and build metadata are not supported."
             exit 1
           fi
-          
+
           echo "Validated version: $VALIDATED_VERSION"
           echo "VALIDATED_VERSION=$VALIDATED_VERSION" >> "$GITHUB_OUTPUT"
 
       - name: Deprecate package version
         run: |
           VERSION="${{ steps.version.outputs.VALIDATED_VERSION }}"
-          
+
           if [[ "${{ inputs.dry_run }}" == "true" ]]; then
             echo "🔍 DRY RUN: Would deprecate: $VERSION"
             echo "🔍 DRY RUN: With message: ${{ inputs.message }}"
@@ -92,7 +92,7 @@ jobs:
         if: ${{ inputs.unpublish }}
         run: |
           VERSION="${{ steps.version.outputs.VALIDATED_VERSION }}"
-          
+
           if [[ "${{ inputs.dry_run }}" == "true" ]]; then
             echo "🔍 DRY RUN: Would unpublish: $VERSION"
             echo "⚠️  WARNING: This action would be irreversible and is discouraged by npm."
@@ -108,10 +108,10 @@ jobs:
       - name: Verify action
         run: |
           VERSION="${{ steps.version.outputs.VALIDATED_VERSION }}"
-          
+
           # Extract just the version number
           VERSION_NUM="${VERSION##*@}"
-          
+
           if [[ "${{ inputs.dry_run }}" == "true" ]]; then
             echo "🔍 DRY RUN completed successfully - no actual changes were made"
             echo "Would have deprecated version $VERSION_NUM"
@@ -129,4 +129,3 @@ jobs:
               echo "✅ Version $VERSION_NUM has also been unpublished"
             fi
           fi
-
