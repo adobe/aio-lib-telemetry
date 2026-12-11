@@ -96,7 +96,10 @@ function __getLoggerInternal({
  * logger.debug("Hello, world!");
  * ```
  */
-export function getLogger(name: string, config?: AioLoggerConfig) {
+export function getLogger(
+  name: string,
+  config?: AioLoggerConfig,
+): ReturnType<typeof AioLogger> {
   return __getLoggerInternal({ config, forceSDKInitialized: true, name });
 }
 

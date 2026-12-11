@@ -59,8 +59,8 @@ export default defineConfig({
   minify: false,
   nodeProtocol: "strip",
   outputOptions: {
+    comments: { legal: true },
     dir: OUT_DIR,
-    legalComments: "inline",
 
     minifyInternalExports: false,
   },

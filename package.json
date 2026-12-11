@@ -123,7 +123,7 @@
   "devDependencies": {
     "@biomejs/biome": "^2.6.10",
     "@changesets/changelog-github": "1.0.1",
-    "@changesets/cli": "3.0.3",
+    "@changesets/cli": "3.1.0",
     "@tsconfig/node-lts": "^24.0.0",
     "@tsconfig/node-ts": "^23.6.4",
     "@tsconfig/recommended": "^1.0.13",
@@ -134,14 +134,14 @@
     "knip": "^6.14.1",
     "lint-staged": "^17.0.5",
     "publint": "^0.3.21",
-    "tsdown": "0.22.3",
+    "tsdown": "0.23.8",
     "typedoc": "^0.28.19",
     "typedoc-plugin-markdown": "^4.11.0",
     "typescript": "^6.0.3",
     "ultracite": "^8.0.0",
     "vitest": "^5.0.0"
   },
-  "packageManager": "pnpm@12.4.1",
+  "packageManager": "pnpm@12.27.0",
   "engines": {
     "node": ">=22 <=24"
   }
