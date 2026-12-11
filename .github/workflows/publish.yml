@@ -28,6 +28,7 @@ jobs:
         with:
           install-deps: true
           node-version: lts/*
+          registry-url: "https://registry.npmjs.org"
 
       - name: Build artifacts
         run: pnpm run build
@@ -42,7 +43,7 @@ jobs:
           pr-title: "[CI] Release Package"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          NPM_TOKEN: ${{ secrets.ADOBE_BOT_NPM_TOKEN }}
+          NODE_AUTH_TOKEN: ${{ secrets.ADOBE_BOT_NPM_TOKEN }}
 
       - name: Generate Slack Announcement
         id: announcement

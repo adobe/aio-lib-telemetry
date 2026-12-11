@@ -10,6 +10,11 @@ inputs:
     required: false
     default: true
 
+  registry-url:
+    description: "npm registry to write an .npmrc for, read with NODE_AUTH_TOKEN"
+    required: false
+    default: ""
+
 runs:
   using: "composite"
   steps:
@@ -21,6 +26,7 @@ runs:
       with:
         node-version: ${{ inputs.node-version }}
         cache: "pnpm"
+        registry-url: ${{ inputs.registry-url }}
 
     - name: Install dependencies
       if: ${{ inputs.install-deps }}
