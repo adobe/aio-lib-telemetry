@@ -1,5 +1,11 @@
 # `@adobe/aio-lib-telemetry`
 
+## 1.4.0
+
+### Minor Changes
+
+- [#154](https://github.com/adobe/aio-lib-telemetry/pull/154) [`1d08b13`](https://github.com/adobe/aio-lib-telemetry/commit/1d08b139a78eef3f9434ab89e377dbd7bb063495) Thanks [@obarcelonap](https://github.com/obarcelonap)! - Add Node 26 support
+
 ## 1.3.0
 
 ### Minor Changes
