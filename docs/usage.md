@@ -72,6 +72,9 @@ There are two ways to configure Open Telemetry in Node.js:
 
 This is the currently supported method for configuring OpenTelemetry with this library. You'll need to provide a NodeSDK configuration object that will be passed directly to the `NodeSDK` constructor. For detailed information about each configuration option, please refer to the [official OpenTelemetry documentation](https://opentelemetry.io/docs/languages/js/instrumentation/#initialize-the-sdk).
 
+> [!NOTE]
+> On Node.js 25+ (including 26), the OTLP gRPC exporters (via `@grpc/grpc-js`) fail with `ERR_INVALID_ARG_VALUE` when connecting over TLS to an endpoint addressed by an IP literal (e.g. `https://10.0.0.5:4317`), because Node no longer allows an IP as the TLS server name. See [grpc/grpc-node#3127](https://github.com/grpc/grpc-node/issues/3127). Hostnames, plaintext gRPC and the HTTP/protobuf exporters are unaffected. As a workaround, use a hostname, set the `grpc.ssl_target_name_override` channel option, or use an HTTP/protobuf exporter.
+
 #### Environment Variables
 
 > [!WARNING]
