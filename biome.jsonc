@@ -9,7 +9,8 @@
       "!coverage",
       "!node_modules",
       "!**/skills",
-      "!**/evals"
+      "!**/evals",
+      "!**/{CODE_OF_CONDUCT,CONTRIBUTING,SECURITY}.md"
     ]
   },
 
@@ -21,6 +22,12 @@
       "quoteStyle": "double",
       "semicolons": "always",
       "trailingCommas": "all"
+    }
+  },
+
+  "yaml": {
+    "formatter": {
+      "bracketSpacing": false
     }
   },
 
@@ -59,6 +66,17 @@
         "rules": {
           "style": {
             "noMagicNumbers": "off"
+          }
+        }
+      }
+    },
+    {
+      // False positive: `declare global` blocks need `var` to declare globals.
+      "includes": ["global.d.ts"],
+      "linter": {
+        "rules": {
+          "style": {
+            "useVarsOnTop": "off"
           }
         }
       }

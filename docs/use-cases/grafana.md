@@ -1,10 +1,10 @@
 # OpenTelemetry Instrumentation with Grafana
 
-<br />
+<br>
 <div align="center">
   <img alt="Grafana Logo" src="../../docs/images/grafana/logo.png">
 </div>
-<br />
+<br>
 
 This guide demonstrates how to quickly set up Grafana with App Builder runtime actions using the Docker LGTM stack, an all-in-one OpenTelemetry backend perfect for development and testing.
 

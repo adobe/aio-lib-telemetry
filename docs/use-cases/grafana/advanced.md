@@ -1,10 +1,10 @@
 # Advanced Grafana Setup with Custom Configuration
 
-<br />
+<br>
 <div align="center">
   <img alt="Grafana Logo" src="../../../docs/images/grafana/logo.png">
 </div>
-<br />
+<br>
 
 This guide demonstrates how to configure a fully customizable Grafana observability stack using individual components (Tempo, Prometheus, Loki) with a custom OpenTelemetry Collector configuration. This approach provides complete control over each component but requires more setup than the [Quick Start guide](../grafana.md).
 

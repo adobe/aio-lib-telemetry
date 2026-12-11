@@ -533,7 +533,9 @@ import { defineTelemetryConfig } from "@adobe/aio-lib-telemetry";
 
 const telemetryConfig = defineTelemetryConfig((params, isDev) => {
   return {
-    sdkConfig: {/* SDK Configuration */},
+    sdkConfig: {
+      /* SDK Configuration */
+    },
     diagnostics: {
       logLevel: "debug",
 
